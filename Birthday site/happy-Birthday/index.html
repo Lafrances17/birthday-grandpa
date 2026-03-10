@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <title>Happy Birthday Grandpa </title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <audio id="song" src="song.mp3"></audio>
+  <div class="confetti"></div>
+
+  <!-- Slideshow container -->
+  <div class="slideshow">
+    <!-- Slide 1: Typing Happy Birthday -->
+    <section class="slide active" id="slide-typing">
+      <div class="typing-container">
+        <h1 id="typing"></h1>
+        <button id="nextBtn" class="btn">Continue to Wishes</button>
+      </div>
+    </section>
+
+    <!-- Slide 2: Picture and wishes -->
+    <section class="slide" id="slide-wishes">
+      <div class="wish-container">
+        <img src="../grandpa.png" alt="Grandpa" class="photo">
+        <div class="text">
+          <h2>Happy Birthday Grandpa🎊🎉❤️ </h2>
+          <p>
+            Wishing you a day filled with joy, love, and all the happiness you deserve.
+            May your year ahead be blessed with good health and cherished moments.
+          </p>
+          <button id="prevBtn" class="btn">Back</button>
+          <button id="playMusic" class="btn">Play Music</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
